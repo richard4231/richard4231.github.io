@@ -33,6 +33,11 @@
         "title": "Seestadt 2045 – komplexe Version",
         "url": "https://richard4231.github.io/26-11-Postfossile-Stadt/",
         "img": "screenshots/26-11-Seestadt-komplex.png"
+      },
+      {
+        "title": "Micromorts – wie riskant ist das?",
+        "url": "https://richard4231.github.io/26-12-Micromorts/",
+        "img": "screenshots/26-12-Micromorts.png"
       }
     ]
   },
@@ -133,7 +138,7 @@
         "url": "https://richard4231.github.io/22-09-PiPaths-v03-3D/",
         "img": "screenshots/22-09-PiPaths-v03-3D.png"
       },
-            {
+      {
         "title": "Pi Paths 3D v05",
         "url": "https://richard4231.github.io/26-01-PiPaths-spheres-v05/",
         "img": "screenshots/26-01-PiPaths-spheres-v05.png"

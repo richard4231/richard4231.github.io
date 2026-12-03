@@ -6,6 +6,7 @@
 - [Greenhouse Gamble](https://richard4231.github.io/25-11-greenhouse-gamble/)
 - [Seestadt 2045 – einfache Version](https://richard4231.github.io/26-11-Postfossile-Stadt/einfach.html) – inspiriert durch Postfossil Cities
 - [Seestadt 2045 – komplexe Version](https://richard4231.github.io/26-11-Postfossile-Stadt/)
+- [Micromorts – wie riskant ist das?](https://richard4231.github.io/26-12-Micromorts/) – Spiegel von [hugo0.com/micromorts](https://hugo0.com/micromorts), Daten CC BY 4.0
 
 ## Muster erkunden
 - [Pascal meets Sierpinksi](https://richard4231.github.io/21-04-pascaltriangleoptimized/)
